@@ -10,10 +10,13 @@ Once you have accessed the router administration panel, you can access the setup
 **The common username and password **
 
 Users of D-Link router with the IP address 192.168.0.1 can access the router administration console by using the following details. 
-•	Username: admin
-•	Password: blank
+* •	Username: admin
+* •	Password: blank
+
 If you use the Netgear router with the IP address 192.168.0.1, then you can login to the router’s administration section by using the following details. 
-•	 Username: admin
-•	Password: 1234
+* •	 Username: admin
+* •	Password: 1234
+
 ![](http://www.ipaddressdefinition.com/wp-content/uploads/2016/03/192.168.0.1-IP-Address.png)
+
 You can change the password of your router easily.  You have to login to your router control panel at first. Choose the security or administrative section in this router control panel.  If you click the link change the password, you have to type a new password two times.  Once you have saved all these changes in your router control panel, you can access this control panel again by using the new password.  
